@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecg-lab"
+version = "0.1.0"
+description = "Synthetic ECG generation, Pan-Tompkins QRS detection and HRV metrics (descriptive only, no diagnosis)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.6",
+]
+
+[project.scripts]
+ecg-lab = "ecg_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ecg_lab*"]
